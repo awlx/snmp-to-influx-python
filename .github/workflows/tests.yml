@@ -16,7 +16,7 @@ jobs: # Docs: <https://git.io/JvxXE>
       - uses: actions/checkout@v7
         with: {fetch-depth: 0}
 
-      - uses: zricethezav/gitleaks-action@v1 # Action page: <https://github.com/zricethezav/gitleaks-action>
+      - uses: zricethezav/gitleaks-action@v3 # Action page: <https://github.com/zricethezav/gitleaks-action>
  
   run-linters:
     name: Run linters
